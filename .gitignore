@@ -1,0 +1,21 @@
+# Secrets: never commit real credentials. Only .env.example templates are tracked.
+.env*
+!.env.example
+*.pem
+*.key
+
+# Dependencies & build output
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.tsbuildinfo
+
+# Local tooling / OS noise
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
